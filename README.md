@@ -1,12 +1,4 @@
-<p align="center">
-  <a href="https://colab.research.google.com/github/amirmirzakhani/Persian-Audio-Summarizer/blob/main/Persian_Audio_Summarizer.ipynb">
-    <img src="https://colab.research.google.com/assets/colab-badge.svg"
-         alt="Open In Colab"/>
-  </a>
-</p>
-<p align="center">
-  <img src="poster.png" alt="Persian Audio Summarizer Poster" width="800">
-</p>
+
 
  <div align="center">
 
