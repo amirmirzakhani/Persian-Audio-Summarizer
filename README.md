@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://colab.research.google.com/github/USERNAME/REPOSITORY/blob/main/Persian_Audio_Summarizer.ipynb">
+  <a href="https://colab.research.google.com/github/amirmirzakhani/Persian-Audio-Summarizer/blob/main/Persian_Audio_Summarizer.ipynb">
     <img src="https://colab.research.google.com/assets/colab-badge.svg"
          alt="Open In Colab"/>
   </a>
