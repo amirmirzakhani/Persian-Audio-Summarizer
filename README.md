@@ -8,159 +8,169 @@
   <img src="poster.png" alt="Persian Audio Summarizer Poster" width="800">
 </p>
 
-### AI-Powered Persian Audio Transcription & Summarization
+ <div align="center">
 
-An AI-powered tool that converts audio recordings into text and generates structured summaries in PDF format.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/amirmirzakhani/Persian-Audio-Summarizer/blob/main/Persian_Audio_Summarizer.ipynb)
 
-This project is designed to process Persian audio recordings, extract their complete transcripts, identify the main topics, and generate organized study notes.
+<img src="poster.png" alt="پوستر خلاصه‌ساز صوت فارسی" width="800">
 
-The application runs on **Google Colab** and provides a simple web interface using **Gradio**.
+</div>
 
----
+# خلاصه‌ساز هوشمند صوت فارسی
 
-## Features
+### تبدیل گفتار فارسی به متن و تولید خلاصه ساختاریافته با خروجی PDF
 
-- **Audio to Text:** Convert audio recordings into text.
-- **Multiple Audio Formats:** Support audio formats handled by FFmpeg.
-- **Persian Speech Recognition:** Transcribe Persian audio using Lombalo ASR.
-- **AI Summarization:** Generate structured summaries using an LLM.
-- **Topic Extraction:** Identify the main subjects and important points.
-- **PDF Export:** Generate downloadable PDF summaries.
-- **Full Transcript:** Export the complete processed transcript separately.
-- **Web Interface:** Upload and process audio through a Gradio interface.
-- **Google Colab:** Run the project without installing the application locally.
+این پروژه یک ابزار مبتنی بر هوش مصنوعی است که فایل‌های صوتی را به متن تبدیل می‌کند و سپس خلاصه‌ای ساختاریافته از محتوای آن‌ها ارائه می‌دهد.
+
+این ابزار برای پردازش فایل‌های صوتی فارسی طراحی شده است. متن کامل گفتار را استخراج می‌کند، موضوعات اصلی را شناسایی می‌کند و در نهایت یک فایل PDF شامل خلاصه و نکات مهم تولید می‌کند.
+
+این پروژه در محیط **Google Colab** اجرا می‌شود و از رابط کاربری **Gradio** استفاده می‌کند.
 
 ---
 
-## How It Works
+## قابلیت‌ها
 
-The application follows a simple processing pipeline:
+- **تبدیل صوت به متن:** استخراج متن از فایل‌های صوتی.
+- **پشتیبانی از فرمت‌های مختلف:** پردازش فرمت‌های صوتی قابل پشتیبانی توسط FFmpeg.
+- **تشخیص گفتار فارسی:** استفاده از مدل Lombalo ASR برای تبدیل گفتار به متن.
+- **خلاصه‌سازی هوشمند:** تولید خلاصه با استفاده از مدل زبانی بزرگ (LLM).
+- **استخراج موضوعات اصلی:** شناسایی موضوعات و نکات مهم محتوای صوتی.
+- **خروجی PDF:** تولید فایل PDF شامل خلاصه و موضوعات مهم.
+- **متن کامل گفتگو:** دریافت متن کامل استخراج‌شده از فایل صوتی.
+- **رابط کاربری وب:** بارگذاری و پردازش فایل صوتی از طریق Gradio.
+- **اجرای آنلاین:** استفاده از پروژه در Google Colab بدون نیاز به نصب محلی.
 
-1. **Audio Upload:** The user uploads an audio recording.
-2. **Audio Processing:** FFmpeg converts the audio into the required format.
-3. **Speech Recognition:** Lombalo ASR converts the audio into text.
-4. **Text Processing:** The extracted transcript is prepared for summarization.
-5. **AI Summarization:** The language model generates a structured summary.
-6. **PDF Generation:** The application creates a PDF containing the title, summary, and important topics.
+---
 
-### Output Files
+## نحوه عملکرد
 
-The application generates two separate files:
+این برنامه مراحل زیر را برای پردازش فایل صوتی اجرا می‌کند:
 
-| File | Description |
+1. **بارگذاری فایل صوتی:** کاربر فایل صوتی خود را بارگذاری می‌کند.
+2. **پردازش صوت:** ابزار FFmpeg فایل صوتی را به فرمت مورد نیاز تبدیل می‌کند.
+3. **تشخیص گفتار:** مدل Lombalo ASR گفتار را به متن تبدیل می‌کند.
+4. **پردازش متن:** متن استخراج‌شده برای مرحله خلاصه‌سازی آماده می‌شود.
+5. **خلاصه‌سازی هوشمند:** مدل زبانی، خلاصه‌ای ساختاریافته از متن تولید می‌کند.
+6. **تولید PDF:** برنامه فایل PDF شامل عنوان، خلاصه و موضوعات مهم را ایجاد می‌کند.
+
+### فایل‌های خروجی
+
+برنامه دو فایل جداگانه تولید می‌کند:
+
+| فایل خروجی | توضیحات |
 |---|---|
-| Full Transcript | Complete processed text extracted from the audio. |
-| Summary PDF | A structured PDF containing the title, summary, and important topics. |
+| متن کامل (Full Transcript) | متن کامل پردازش‌شده و استخراج‌شده از فایل صوتی |
+| خلاصه PDF (Summary PDF) | فایل PDF شامل عنوان، خلاصه و موضوعات مهم |
 
 ---
 
-## Technologies Used
+## فناوری‌های استفاده‌شده
 
-| Technology | Purpose |
+| فناوری | کاربرد |
 |---|---|
-| Python | Main programming language |
-| Google Colab | Execution environment |
-| Lombalo ASR | Speech recognition |
-| FFmpeg | Audio conversion and preprocessing |
-| Groq API | Access to the language model |
-| GPT-OSS-120B | Text summarization |
-| Gradio | Web-based user interface |
-| ReportLab | PDF generation |
+| Python | زبان برنامه‌نویسی اصلی |
+| Google Colab | محیط اجرای پروژه |
+| Lombalo ASR | تشخیص گفتار و تبدیل صوت به متن |
+| FFmpeg | تبدیل و پیش‌پردازش فایل‌های صوتی |
+| Groq API | دسترسی به مدل زبانی |
+| GPT-OSS-120B | تولید خلاصه متنی |
+| Gradio | ساخت رابط کاربری وب |
+| ReportLab | تولید فایل PDF |
 
 ---
 
-## Installation & Usage
+## راه‌اندازی و استفاده
 
-You do not need to install Python or configure the project on your computer.
+برای اجرای این پروژه نیازی به نصب Python یا تنظیم محیط برنامه‌نویسی روی رایانه خود ندارید.
 
-The application runs directly in Google Colab.
+تمام مراحل مستقیماً در Google Colab انجام می‌شوند.
 
-### Step 1: Open Google Colab
+### مرحله اول: باز کردن Google Colab
 
-Open the project notebook using the link provided in this repository.
+روی دکمه **Open in Colab** در بالای همین صفحه کلیک کنید تا Notebook پروژه باز شود.
 
-### Step 2: Configure Runtime
+### مرحله دوم: تنظیم محیط اجرا
 
-In Google Colab:
+در محیط Google Colab:
 
-1. Open the **Runtime** menu.
-2. Select **Change runtime type**.
-3. Choose **T4 GPU**, if available and supported by the current ASR configuration.
-4. Click **Save**.
+1. از منوی بالای صفحه وارد بخش **Runtime** شوید.
+2. گزینه **Change runtime type** را انتخاب کنید.
+3. در صورت موجود بودن و سازگاری با تنظیمات ASR، گزینه **T4 GPU** را انتخاب کنید.
+4. روی **Save** کلیک کنید.
 
-### Step 3: Run the Notebook
+### مرحله سوم: اجرای سلول‌ها
 
-Run the notebook cells from top to bottom.
+سلول‌های Notebook را به ترتیب، از ابتدا تا انتها اجرا کنید.
 
-For each cell:
+برای هر سلول:
 
-1. Click the Run button.
-2. Wait until execution finishes.
-3. Continue to the next cell.
+1. روی دکمه اجرا کلیک کنید.
+2. منتظر بمانید تا اجرای سلول کامل شود.
+3. سپس سلول بعدی را اجرا کنید.
 
-Some cells download or configure the required dependencies and speech recognition components.
+بعضی از سلول‌ها، وابستگی‌های مورد نیاز و اجزای تشخیص گفتار را دانلود یا پیکربندی می‌کنند.
 
-Wait for each cell to finish before running the next one.
+**نکته:** قبل از اجرای سلول بعدی، منتظر پایان اجرای سلول فعلی بمانید.
 
-### Step 4: Launch the Application
+### مرحله چهارم: اجرای برنامه
 
-After running the required setup cells, execute the final application cell.
+پس از اجرای سلول‌های مورد نیاز، سلول نهایی برنامه را اجرا کنید.
 
-Gradio will start the web interface and generate a public access link.
+در این مرحله، رابط کاربری Gradio راه‌اندازی می‌شود و یک لینک عمومی برای دسترسی به برنامه ایجاد می‌کند.
 
-**Important:**
+**نکته مهم:**
 
-Click the Gradio link generated by Cell 4.
+روی لینک Gradio که در خروجی سلول چهارم نمایش داده می‌شود کلیک کنید. برنامه در یک زبانه جدید مرورگر باز خواهد شد.
 
-The application will open in a new browser tab.
+### مرحله پنجم: بارگذاری فایل صوتی
 
-### Step 5: Upload Your Audio
+در رابط کاربری Gradio:
 
-Inside the Gradio interface:
+1. کلید API مربوط به Groq را وارد کنید.
+2. فایل صوتی خود را انتخاب کنید یا آن را در بخش بارگذاری فایل بکشید و رها کنید.
+3. پردازش را شروع کنید.
+4. منتظر بمانید تا مراحل تبدیل صوت به متن و خلاصه‌سازی کامل شوند.
 
-1. Enter your Groq API key.
-2. Select or drag and drop your audio file into the upload section.
-3. Start the processing operation.
-4. Wait for transcription and summarization to finish.
+### مرحله ششم: دریافت خروجی‌ها
 
-### Step 6: Download Results
+پس از پایان پردازش، دو فایل برای دانلود در اختیار شما قرار می‌گیرد:
 
-After processing, two output files will be available:
+- فایل متن کامل استخراج‌شده از صوت
+- فایل PDF شامل خلاصه و موضوعات مهم
 
-- Download the complete transcript.
-- Download the generated summary PDF.
-
-Your files are ready!
+اکنون می‌توانید خروجی‌های پروژه را دانلود کنید.
 
 ---
 
-## API Configuration
+## تنظیمات API
 
-This project uses the Groq API to access the language model.
+این پروژه برای دسترسی به مدل زبانی از **Groq API** استفاده می‌کند.
 
-You need a valid API key to use the summarization feature.
+برای استفاده از قابلیت خلاصه‌سازی، به یک کلید API معتبر نیاز دارید.
 
-You can obtain an API key from:
+برای دریافت کلید API به لینک زیر مراجعه کنید:
 
-https://console.groq.com/keys
+[دریافت کلید API از Groq](https://console.groq.com/keys)
 
-Enter your API key in the application interface when requested.
+در زمان اجرای برنامه، کلید API خود را در رابط کاربری وارد کنید.
 
-**Security Note:** Never publish your API key in your notebook, GitHub repository, or public screenshots.
-
----
-
-## Requirements
-
-- A Google account.
-- Internet connection.
-- Google Colab.
-- A valid Groq API key.
-- A supported audio file.
+**نکته امنیتی:** کلید API خود را در Notebook، مخزن عمومی GitHub یا تصاویر منتشرشده قرار ندهید.
 
 ---
 
-## Project Structure
+## پیش‌نیازها
+
+برای اجرای پروژه به موارد زیر نیاز دارید:
+
+- حساب کاربری Google
+- اتصال به اینترنت
+- دسترسی به Google Colab
+- کلید API معتبر از Groq
+- یک فایل صوتی با فرمت پشتیبانی‌شده
+
+---
+
+## ساختار پروژه
 
 ```text
 Persian-Audio-Summarizer/
@@ -169,27 +179,28 @@ Persian-Audio-Summarizer/
 ├── Persian_Audio_Summarizer.ipynb
 ├── requirements.txt
 ├── .gitignore
-└── LICENSE
+├── LICENSE
+└── poster.png
 ```
 
 ---
 
-## Limitations
+## محدودیت‌ها
 
-- Transcription quality depends on audio quality and speech clarity.
-- Summarization requires a valid API key.
-- Processing time depends on audio duration and available computational resources.
-- GPU availability depends on Google Colab resources.
-- Public Gradio links are temporary and should not be treated as permanent hosting.
-
----
-
-## License
-
-This project is distributed under the MIT License.
+- دقت تبدیل گفتار به متن به کیفیت فایل صوتی و وضوح گفتار بستگی دارد.
+- قابلیت خلاصه‌سازی به کلید API معتبر نیاز دارد.
+- زمان پردازش به مدت فایل صوتی و منابع محاسباتی در دسترس بستگی دارد.
+- دسترسی به GPU در Google Colab به منابع موجود این سرویس بستگی دارد.
+- لینک عمومی Gradio موقت است و نباید به‌عنوان یک سرویس میزبانی دائمی در نظر گرفته شود.
 
 ---
 
-## Author
+## مجوز استفاده
 
-Developed as an AI-powered audio transcription and summarization project.
+این پروژه تحت مجوز **MIT License** منتشر شده است.
+
+---
+
+## توسعه‌دهنده
+
+توسعه‌یافته به‌عنوان یک پروژه هوش مصنوعی برای تبدیل گفتار فارسی به متن و خلاصه‌سازی هوشمند محتوای صوتی.
