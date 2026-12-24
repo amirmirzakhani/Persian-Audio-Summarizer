@@ -7,7 +7,6 @@
 <p align="center">
   <img src="poster.png" alt="Persian Audio Summarizer Poster" width="800">
 </p>
-# Persian Audio Summarizer
 
 ### AI-Powered Persian Audio Transcription & Summarization
 
